@@ -1,0 +1,55 @@
+/* Seleciona o elemento raiz body para aplicar a tipografia padrão da interface */
+body {
+    /* Define a pilha de fontes nativas modernas do sistema operacional */
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+} /* Fecha a regra do body */
+
+/* Seleciona as abas inativas no cabeçalho escuro para melhorar o contraste */
+.nav-tabs .nav-link {
+    /* Define um fundo levemente translúcido para as abas não selecionadas */
+    background-color: rgba(255, 255, 255, 0.08);
+    /* Adiciona um pequeno espaçamento lateral entre as abas */
+    margin-right: 4px;
+    /* Suaviza a transição de cores ao passar o mouse */
+    transition: background-color 0.2s ease;
+} /* Fecha a regra das abas inativas */
+
+/* Aplica destaque visual ao passar o mouse sobre uma aba inativa */
+.nav-tabs .nav-link:hover {
+    /* Clareia ligeiramente o fundo da aba sob o cursor */
+    background-color: rgba(255, 255, 255, 0.16);
+} /* Fecha a regra de hover das abas */
+
+/* Seleciona a aba atualmente ativa no Bootstrap */
+.nav-tabs .nav-link.active {
+    /* Aplica fundo branco sólido para fundir visualmente a aba com o cartão abaixo */
+    background-color: #ffffff;
+    /* Remove a borda inferior da aba ativa */
+    border-bottom-color: transparent;
+} /* Fecha a regra da aba ativa */
+
+/* Ajusta os cartões conectados diretamente abaixo das abas */
+.border-top-0 {
+    /* Remove o arredondamento do canto superior esquerdo */
+    border-top-left-radius: 0;
+    /* Remove o arredondamento do canto superior direito */
+    border-top-right-radius: 0;
+} /* Fecha a regra de borda superior */
+
+/* Estiliza o elemento pre que exibe o retorno JSON da API */
+.json-viewer {
+    /* Aplica fonte monoespaçada para alinhar chaves e valores JSON */
+    font-family: "Consolas", "Courier New", monospace;
+    /* Define o tamanho confortável de leitura para código */
+    font-size: 0.9rem;
+    /* Garante altura mínima para o visor não colapsar quando vazio */
+    min-height: 170px;
+    /* Limita a altura máxima para evitar que listas longas estiquem toda a página */
+    max-height: 420px;
+    /* Ativa barra de rolagem vertical apenas quando o conteúdo ultrapassar 420px */
+    overflow-y: auto;
+    /* Quebra textos extensos automaticamente evitando rolagem horizontal */
+    white-space: pre-wrap;
+    /* Suaviza a mudança visual entre respostas de sucesso (2xx) e erro (4xx/5xx) */
+    transition: color 0.25s ease, background-color 0.25s ease;
+} /* Fecha a regra do visor JSON */
