@@ -1,7 +1,7 @@
 require("dotenv").config();
 const express = require("express");
 const path = require("path");
-const { validarHeadersJson } = require("./src/Middlewares/Segurancamiddleware");
+const { validarHeadersJson } = require("./src/Middlewares/Segurancamiddlewares");
 const Veiculoroutes = require("./src/Routes/Veiculoroutes");
 const app = express();
 const PORTA = process.env.PORT;
