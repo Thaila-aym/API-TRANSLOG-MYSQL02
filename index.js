@@ -17,3 +17,4 @@ app.use((req, res) => {
 app.listen(PORTA, () => {
     console.log(`Servidor ativo em: http://localhost:${PORTA}`);
 });
+>>>>>>> 0a7dbd6b4096ccc76ac5b4135a58574bbdaca713
